@@ -1,0 +1,21 @@
+# Visual Studio / .NET
+.vs/
+**/bin/
+**/obj/
+**/TestResults/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.pfx
+*.mdf
+*.ldf
+*.bak
+.env
+.env.*
+exports/
+
+BAN-DI-THI/
+BAN-DI-THI-TAM/
+BAN-DI-THI.zip
+build-di-thi.log

@@ -1,0 +1,66 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <RootNamespace>HighlandsApp</RootNamespace>
+    <AssemblyName>HighlandsApp</AssemblyName>
+    <ApplicationIcon>wwwroot\branding\highlands.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
+    <ForceDesignerDpiUnaware>true</ForceDesignerDpiUnaware>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BUS\BUS.csproj" />
+    <ProjectReference Include="..\DTO\DTO.csproj" />
+    <EmbeddedResource Include="wwwroot\branding\logo.png" LogicalName="Highlands.Brand.Color" />
+    <EmbeddedResource Include="wwwroot\branding\logo-trang.png" LogicalName="Highlands.Brand.White" />
+    <EmbeddedResource Include="wwwroot\branding\highlands.ico" LogicalName="Highlands.Brand.Icon" />
+    <None Update="ketnoi.config" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Update="wwwroot\**\*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Compile Update="DungChung\FormChonMon.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="DungChung\FormChonMon.Designer.cs"><DependentUpon>FormChonMon.cs</DependentUpon></Compile>
+    <Compile Update="DungChung\FormKetNoi.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="DungChung\FormKetNoi.Designer.cs"><DependentUpon>FormKetNoi.cs</DependentUpon></Compile>
+    <Compile Update="DungChung\FormTaiKhoan.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="DungChung\FormTaiKhoan.Designer.cs"><DependentUpon>FormTaiKhoan.cs</DependentUpon></Compile>
+    <Compile Update="NhanVien\FormBanHang.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="NhanVien\FormBanHang.Designer.cs"><DependentUpon>FormBanHang.cs</DependentUpon></Compile>
+    <Compile Update="NhanVien\FormChiTietDon.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="NhanVien\FormChiTietDon.Designer.cs"><DependentUpon>FormChiTietDon.cs</DependentUpon></Compile>
+    <Compile Update="NhanVien\FormDoiMatKhau.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="NhanVien\FormDoiMatKhau.Designer.cs"><DependentUpon>FormDoiMatKhau.cs</DependentUpon></Compile>
+    <Compile Update="NhanVien\FormDonOnline.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="NhanVien\FormDonOnline.Designer.cs"><DependentUpon>FormDonOnline.cs</DependentUpon></Compile>
+    <Compile Update="NhanVien\FormHoaDon.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="NhanVien\FormHoaDon.Designer.cs"><DependentUpon>FormHoaDon.cs</DependentUpon></Compile>
+    <Compile Update="NhanVien\FormKhung.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="NhanVien\FormKhung.Designer.cs"><DependentUpon>FormKhung.cs</DependentUpon></Compile>
+    <Compile Update="NhanVien\FormLichSuGiaoDich.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="NhanVien\FormLichSuGiaoDich.Designer.cs"><DependentUpon>FormLichSuGiaoDich.cs</DependentUpon></Compile>
+    <Compile Update="NhanVien\FormNhanVien.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="NhanVien\FormNhanVien.Designer.cs"><DependentUpon>FormNhanVien.cs</DependentUpon></Compile>
+    <Compile Update="NhanVien\FormNhapLyDo.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="NhanVien\FormNhapLyDo.Designer.cs"><DependentUpon>FormNhapLyDo.cs</DependentUpon></Compile>
+    <Compile Update="NhanVien\FormQuanLyDon.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="NhanVien\FormQuanLyDon.Designer.cs"><DependentUpon>FormQuanLyDon.cs</DependentUpon></Compile>
+    <Compile Update="NhanVien\FormThanhToan.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="NhanVien\FormThanhToan.Designer.cs"><DependentUpon>FormThanhToan.cs</DependentUpon></Compile>
+    <Compile Update="QuanLy\FormQuanLyKhuyenMai.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="QuanLy\FormQuanLyKhuyenMai.Designer.cs"><DependentUpon>FormQuanLyKhuyenMai.cs</DependentUpon></Compile>
+    <Compile Update="QuanLy\FormQuanLySanPham.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="QuanLy\FormQuanLySanPham.Designer.cs"><DependentUpon>FormQuanLySanPham.cs</DependentUpon></Compile>
+    <Compile Update="QuanLy\FormThemSuaDanhMuc.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="QuanLy\FormThemSuaDanhMuc.Designer.cs"><DependentUpon>FormThemSuaDanhMuc.cs</DependentUpon></Compile>
+    <Compile Update="QuanLy\FormThemSuaKhuyenMai.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="QuanLy\FormThemSuaKhuyenMai.Designer.cs"><DependentUpon>FormThemSuaKhuyenMai.cs</DependentUpon></Compile>
+    <Compile Update="QuanLy\FormThemSuaSanPham.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="QuanLy\FormThemSuaSanPham.Designer.cs"><DependentUpon>FormThemSuaSanPham.cs</DependentUpon></Compile>
+    <Compile Update="QuanLy\FormThemSuaTopping.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="QuanLy\FormThemSuaTopping.Designer.cs"><DependentUpon>FormThemSuaTopping.cs</DependentUpon></Compile>
+    <Compile Update="QuanLy\FormThongKe.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="QuanLy\FormThongKe.Designer.cs"><DependentUpon>FormThongKe.cs</DependentUpon></Compile>
+  </ItemGroup>
+</Project>
