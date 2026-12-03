@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework><UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting><Nullable>disable</Nullable><ImplicitUsings>disable</ImplicitUsings>
+    <RootNamespace>HighlandsBanHang</RootNamespace><AssemblyName>HighlandsCommon</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.2" />
+    <EmbeddedResource Include="wwwroot\branding\logo.png" LogicalName="Highlands.Brand.Color" />
+    <EmbeddedResource Include="wwwroot\branding\logo-trang.png" LogicalName="Highlands.Brand.White" />
+    <EmbeddedResource Include="wwwroot\branding\highlands.ico" LogicalName="Highlands.Brand.Icon" />
+    <EmbeddedResource Include="sql\cai-dat.sql" LogicalName="cai-dat.sql" />
+    <EmbeddedResource Include="sql\menu-mau.sql" LogicalName="menu-mau.sql" />
+    <EmbeddedResource Include="sql\dong-bo-don-cu.sql" LogicalName="dong-bo-don-cu.sql" />
+    <None Update="ketnoi.config" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Update="wwwroot\**\*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="Forms\FormChonMon.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\FormChonMon.Designer.cs"><DependentUpon>FormChonMon.cs</DependentUpon></Compile>
+    <Compile Update="Forms\FormKetNoi.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\FormKetNoi.Designer.cs"><DependentUpon>FormKetNoi.cs</DependentUpon></Compile>
+    <Compile Update="Forms\FormDangNhap.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\FormDangNhap.Designer.cs"><DependentUpon>FormDangNhap.cs</DependentUpon></Compile>
+    <Compile Update="Forms\FormTaiKhoan.cs"><SubType>Form</SubType></Compile>
+    <Compile Update="Forms\FormTaiKhoan.Designer.cs"><DependentUpon>FormTaiKhoan.cs</DependentUpon></Compile>
+  </ItemGroup>
+</Project>
