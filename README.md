@@ -12,19 +12,7 @@ Giảng viên: ThS. Cấn Đức Điệp. Lớp D19CNPM3, khóa 2024–2029.
 | Ngô Trung Chiến | 24810310198 | Nhân viên: đăng nhập, bán hàng, đơn hàng, thanh toán, tra cứu |
 | Nguyễn Trường Giang | 24810310 (cần xác nhận đủ mã) | Khách hàng: đăng ký, đặt hàng, hồ sơ, đánh giá, phản hồi, tìm kiếm |
 
-## 2. Hình ảnh kết quả thực tế
-
-Chưa có ảnh chụp của bản mã nguồn này. Sau khi chạy thành công trên Windows, chụp đúng năm màn hình sau, lưu tại `images/` rồi nhúng vào README bằng cú pháp Markdown `![Tên ảnh](images/ten_anh.png)`; không dùng ảnh giả hoặc ảnh phiên bản cũ làm bằng chứng kiểm thử.
-
-| Ảnh cần chụp | Đường dẫn |
-|---|---|
-| Màn hình chính của ứng dụng | `images/01_main_screen.png` |
-| Quản lý sản phẩm (CRUD) | `images/02_crud_screen.png` |
-| Bán hàng hoặc thanh toán | `images/03_transaction_screen.png` |
-| Thống kê doanh thu và Top 5 | `images/04_report_screen.png` |
-| Minh họa xử lý lỗi / an toàn dữ liệu | `images/05_error_handling.png` |
-
-## 3. Kiến trúc và chức năng
+## 2 Kiến trúc và chức năng
 
 ```text
 Highlands.sln
