@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DTO\DTO.csproj" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="5.2.2" />
+    <EmbeddedResource Include="..\..\Database\ScriptDB.sql" LogicalName="cai-dat.sql" />
+    <EmbeddedResource Include="..\..\Database\DungChung\dong-bo-don-cu.sql" LogicalName="dong-bo-don-cu.sql" />
+    <EmbeddedResource Include="..\..\Database\DungChung\menu-mau.sql" LogicalName="menu-mau.sql" />
+    <EmbeddedResource Include="..\..\Database\KhachHang\khach-hang.sql" LogicalName="khach-hang.sql" />
+    <EmbeddedResource Include="..\..\Database\DungChung\TAO-3-TAI-KHOAN-MAU.sql" LogicalName="demo-accounts.sql" />
+  </ItemGroup>
+</Project>
